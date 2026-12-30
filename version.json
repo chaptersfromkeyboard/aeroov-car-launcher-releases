@@ -1,6 +1,6 @@
 {
-  "versionCode": 301,
-  "versionName": "3.0.1",
-  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.0.1/AeroOV-CarLauncher-v3.0.1-release.apk",
-  "changelog": "v3.0.1: Eliminated jagged edges & specular shimmering at 0x MSAA (SurfaceView) via POT/GLES3 mipmapping, mediump roughness/clearcoat/rim AA clamps & 250ms hybrid crisp parked FXAA frame with zero drag/coast overhead."
+  "versionCode": 317,
+  "versionName": "3.1.7",
+  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.7/AeroOV-CarLauncher-v3.1.7-release.apk",
+  "changelog": "v3.1.7: Larger top-right Wi-Fi/Bluetooth/network status icons and Rain/Snow/Lights/Xmas toggles with extra spacing separating status from toggles."
 }
