@@ -1,6 +1,6 @@
 {
-  "versionCode": 320,
-  "versionName": "3.1.10",
-  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.10/AeroOV-CarLauncher-v3.1.10-release.apk",
-  "changelog": "v3.1.10: Simplified all in-app changelogs to concise key points."
+  "versionCode": 330,
+  "versionName": "3.2.0",
+  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.2.0/AeroOV-CarLauncher-v3.2.0-release.apk",
+  "changelog": "v3.2.0: Added separate Settings toggles for Wi-Fi/Bluetooth/Signal icons and the Download/Upload speed indicator."
 }
