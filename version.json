@@ -1,6 +1,6 @@
 {
-  "versionCode": 318,
-  "versionName": "3.1.8",
-  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.8/AeroOV-CarLauncher-v3.1.8-release.apk",
-  "changelog": "v3.1.8: Fixed first-launch black 3D wallpaper screen, fixed Day/Night & Lights toggle stale frame on Adreno 619L (RGBA8 multisample resolve + instant redraw), and refined top-right status icons (25dp / 14sp) & toggle pill (30dp / 18dp icons, 28dp separation)."
+  "versionCode": 319,
+  "versionName": "3.1.9",
+  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.9/AeroOV-CarLauncher-v3.1.9-release.apk",
+  "changelog": "v3.1.9: Higher-contrast raindrop streaks (darker slate-charcoal in Day, brighter icy-silver in Night) and larger, darker concentric floor ripples for clear visibility on car screens (zero extra GPU draw calls)."
 }
