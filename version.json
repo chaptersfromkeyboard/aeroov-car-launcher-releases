@@ -1,6 +1,6 @@
 {
-  "versionCode": 317,
-  "versionName": "3.1.7",
-  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.7/AeroOV-CarLauncher-v3.1.7-release.apk",
-  "changelog": "v3.1.7: Larger top-right Wi-Fi/Bluetooth/network status icons and Rain/Snow/Lights/Xmas toggles with extra spacing separating status from toggles."
+  "versionCode": 318,
+  "versionName": "3.1.8",
+  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.8/AeroOV-CarLauncher-v3.1.8-release.apk",
+  "changelog": "v3.1.8: Fixed first-launch black 3D wallpaper screen, fixed Day/Night & Lights toggle stale frame on Adreno 619L (RGBA8 multisample resolve + instant redraw), and refined top-right status icons (25dp / 14sp) & toggle pill (30dp / 18dp icons, 28dp separation)."
 }
