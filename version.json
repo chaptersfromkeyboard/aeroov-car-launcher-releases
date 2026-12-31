@@ -1,6 +1,6 @@
 {
-  "versionCode": 319,
-  "versionName": "3.1.9",
-  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.9/AeroOV-CarLauncher-v3.1.9-release.apk",
-  "changelog": "v3.1.9: Higher-contrast raindrop streaks (darker slate-charcoal in Day, brighter icy-silver in Night) and larger, darker concentric floor ripples for clear visibility on car screens (zero extra GPU draw calls)."
+  "versionCode": 320,
+  "versionName": "3.1.10",
+  "apkUrl": "https://github.com/chaptersfromkeyboard/aeroov-car-launcher-releases/releases/download/v3.1.10/AeroOV-CarLauncher-v3.1.10-release.apk",
+  "changelog": "v3.1.10: Simplified all in-app changelogs to concise key points."
 }
